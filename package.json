@@ -1,0 +1,16 @@
+{
+  "name": "nordflow-tasks",
+  "version": "1.0.0",
+  "description": "NordFlow Tasks - Internal Project & Task Tracker",
+  "scripts": {
+    "server": "node server/index.js",
+    "client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "cd client && npm run build",
+    "setup": "cd client && npm install && cd .. && cd server && npm install",
+    "seed": "node server/seed.js"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
